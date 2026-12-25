@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Magnet844 🧪
 
-<!--
-**Magnet844/Magnet844** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Writing software, learning in public. Programmer.
 
-Here are some ideas to get you started:
+> Hey. Web developer, Java & Kotlin enjoyer. Into plants. Coding in Lua. 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a programmer. Writing software, learning in public. Based in Coimbra Portugal.
+
+**What do you work with?**
+`Swift & iOS` · `TypeScript & Next.js` · `JavaScript` · `Lua` · `Scala` · `Swift` · `Dart`.
+
+**What are you interested in?**
+Mostly distributed systems, clean code and Linux.
+
+_That's all for now — have a great day._
